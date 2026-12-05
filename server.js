@@ -142,3 +142,9 @@ app.listen(PORT, '0.0.0.0', () => {
   console.log(`  Admin Studio   : http://localhost:${PORT}/admin `);
   console.log(`===============================================`);
 });
+// At the bottom of server.js
+if (process.env.NODE_ENV !== 'production') {
+  app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+}
+
+export default app; // (or module.exports = app; if using CommonJS)
