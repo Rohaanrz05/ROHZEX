@@ -147,4 +147,4 @@ if (process.env.NODE_ENV !== 'production') {
   app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 }
 
-export default app; // (or module.exports = app; if using CommonJS)
+module.exports = app; // Use `export default app;` if your project uses ES modules // (or module.exports = app; if using CommonJS)
